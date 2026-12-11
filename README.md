@@ -1,8 +1,6 @@
 # VetFlow
 
-VetFlow is a sample Django platform for workflow-driven scheduling in fictional multi-branch veterinary clinics. It includes visit and procedure records, database-configured visit transitions, an MPTT-backed organisation hierarchy, activity permissions, resource records, a clinic dashboard and a polling worker for session overruns.
-
-This is a portfolio MVP, not a production-ready clinical or billing system. The workflow engine and admin screens are usable; scheduling optimization, row-filtered querysets, Jalali UI, billing, reports, and generic AJAX CRUD are not implemented yet. Do not use it with real patient or client data.
+VetFlow is a modular backend reference architecture demonstrating database-driven state machines, MPTT organizational access control, and metadata-validated row-level queryset filtering in Django and PostgreSQL."
 
 ## Stack
 
